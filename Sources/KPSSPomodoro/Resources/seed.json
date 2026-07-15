@@ -1,0 +1,1597 @@
+{
+  "topics": [
+    {
+      "name": "Matematik",
+      "colorHex": "#3B4F94"
+    },
+    {
+      "name": "Türkçe",
+      "colorHex": "#B4453D"
+    },
+    {
+      "name": "Coğrafya",
+      "colorHex": "#4E7548"
+    },
+    {
+      "name": "Tarih",
+      "colorHex": "#7B3948"
+    },
+    {
+      "name": "Vatandaşlık",
+      "colorHex": "#C48A3D"
+    }
+  ],
+  "playlists": [
+    {
+      "name": "2026 KPSS Matematik Konu Anlatımı (Mehmet Bilge Yıldız)",
+      "url": "https://www.youtube.com/playlist?list=PL8xiaE-wCWlYAj1jWjyNJzKBGLVZjwPOm",
+      "topic": "Matematik",
+      "videos": [
+        {
+          "title": "1 - KPSS Matematikte Hangi Konudan Kaç Soru Çıkıyor ve Nasıl Çalışmalıyız ? - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=EiPc1aU53gs"
+        },
+        {
+          "title": "2 - İşlem Yeteneği - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=yD33TbopXRA"
+        },
+        {
+          "title": "3 - Denklem Çözme 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=NSq5DfcZj_c"
+        },
+        {
+          "title": "4 - Denklem Çözme 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=pvtGRxq3q54"
+        },
+        {
+          "title": "5 - Değer Verme 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=Vf8_T-b25PE"
+        },
+        {
+          "title": "6 - Değer Verme 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=heUjkIntHmQ"
+        },
+        {
+          "title": "7 - Değer Verme 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=GMKvnVNdsXE"
+        },
+        {
+          "title": "8 - En Büyük En Küçük Sayılar - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=6nLwBIP11-g"
+        },
+        {
+          "title": "9 - Tek   Çift Sayılar 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=jLf6dpeD-mA"
+        },
+        {
+          "title": "10 - Tek   Çift Sayılar 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=lYqrIjEQJ0E"
+        },
+        {
+          "title": "11 - Tek - Çift Sayılar 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=IXEUV35EKE8"
+        },
+        {
+          "title": "12 - Sayı Basamakları 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=cH--kSD-Y6M"
+        },
+        {
+          "title": "13 - Sayı Basamakları 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=o82TAWdmAaM"
+        },
+        {
+          "title": "14 - Sayı Basamakları 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=ii8YUsyNDYQ"
+        },
+        {
+          "title": "15 - Sayı Basamakları 4. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=lBF4QC18gwk"
+        },
+        {
+          "title": "16 - Asal Sayılar - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=8aqwiS43pwY"
+        },
+        {
+          "title": "17 - Pozitif Bölen Sayısı - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=aLW099Gd6bI"
+        },
+        {
+          "title": "18 - Faktöriyel 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=ZIpcHssr5MI"
+        },
+        {
+          "title": "19 - Faktöriyel 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=GS0Gu7Emb5U"
+        },
+        {
+          "title": "20 - Faktöriyel 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=Pgh0CXUh7Jg"
+        },
+        {
+          "title": "21 - Pozitif Negatif Sayılar - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=2WiuIMlfS2c"
+        },
+        {
+          "title": "22 - Ardışık Sayılar 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=6L5EfPyUqKA"
+        },
+        {
+          "title": "23 - Ardışık Sayılar 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=aFh8KAPOk9E"
+        },
+        {
+          "title": "24 - Ardışık Sayıların Toplamı 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=OtIyoSDvG9A"
+        },
+        {
+          "title": "25 - Ardışık Sayıların Toplamı 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=UL4jEG85qWY"
+        },
+        {
+          "title": "26 - Temel Kavramlar Numaralandırma Problemleri - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=F1tOFmiHLeM"
+        },
+        {
+          "title": "27 - Bölme 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=cyz4py-pPK4"
+        },
+        {
+          "title": "28 - Bölme 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=SE5HpX5MjO8"
+        },
+        {
+          "title": "29 - Bölünebilme 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=FVlk9187YHc"
+        },
+        {
+          "title": "30 - Bölünebilme 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=PdksExsJA8M"
+        },
+        {
+          "title": "31 - OBEB - OKEK 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=01A_UviWB9w"
+        },
+        {
+          "title": "32 - OBEB - OKEK 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=UxqNz6bNCr0"
+        },
+        {
+          "title": "33 - OBEB - OKEK 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=K9ngsRZDb5o"
+        },
+        {
+          "title": "34 - Rasyonel ve Ondalık Sayılar 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=U4MtycU-5tI"
+        },
+        {
+          "title": "35 - Rasyonel ve Ondalık Sayılar 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=uwV8Q9LRT2s"
+        },
+        {
+          "title": "36 - Rasyonel ve Ondalık Sayılar 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=4HDQio3Ehs8"
+        },
+        {
+          "title": "37 - Rasyonel ve Ondalık Sayılar 4. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=-71SL4RDlOI"
+        },
+        {
+          "title": "38 - Üslü Sayılar 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=xStjUIV90M4"
+        },
+        {
+          "title": "39 - Üslü Sayılar 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=xI963ZK6kpI"
+        },
+        {
+          "title": "40 - Üslü Sayılar 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=jK7lc_Q7PCA"
+        },
+        {
+          "title": "41 - Köklü Sayılar 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=6Qaiuxiqsmk"
+        },
+        {
+          "title": "42 - Köklü Sayılar 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=PTEk4o3Kk30"
+        },
+        {
+          "title": "43 - Köklü Sayılar 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=-hCvygLpsrs"
+        },
+        {
+          "title": "44 - Basit Eşitsizlik 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=Olm9DZ6P2NI"
+        },
+        {
+          "title": "45 - Basit Eşitsizlik 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=_lNgyTaNYNs"
+        },
+        {
+          "title": "46 - Basit Eşitsizlik 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=EaBndE-7ETE"
+        },
+        {
+          "title": "47 - Mutlak Değer 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=vJPeJ46uSiM"
+        },
+        {
+          "title": "48 - Mutlak Değer 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=vIS-5-c6NYk"
+        },
+        {
+          "title": "49 - Mutlak Değer 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=eYpALe342MI"
+        },
+        {
+          "title": "50 - Çarpanlara Ayırma 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=5Urt4wI1u5A"
+        },
+        {
+          "title": "51 - Çarpanlara Ayırma 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=jWNA7tDCb4E"
+        },
+        {
+          "title": "52 - Çarpanlara Ayırma 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=leep-9Sys6A"
+        },
+        {
+          "title": "53 - Birinci Dereceden Denklemler - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=CU5BRjggXFY"
+        },
+        {
+          "title": "54 - Oran - Orantı 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=N_mWr4P1GDQ"
+        },
+        {
+          "title": "55 - Oran - Orantı 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=SoGyWnrNsKo"
+        },
+        {
+          "title": "56 - Problemlere Nasıl Çalışmalıyız ? - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=ELIw74pxP9I"
+        },
+        {
+          "title": "57 - Sayı Problemleri 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=WSKEw7wBdVc"
+        },
+        {
+          "title": "58 - Sayı Problemleri 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=z9mDZ2RuYhs"
+        },
+        {
+          "title": "59 - Sayı Problemleri 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=G_l5RZKq1yY"
+        },
+        {
+          "title": "60 - Sayı Problemleri 4. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=VeqHNd5XhN0"
+        },
+        {
+          "title": "61 - Sayı Problemleri 5. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=5PyWHr4awMI"
+        },
+        {
+          "title": "62 - Sayı Problemleri 6. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=GiOSbBlaUFs"
+        },
+        {
+          "title": "63 - Sayı Problemleri 7. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=SH1FfuluG1g"
+        },
+        {
+          "title": "64 - Sayı Problemleri 8. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=d_RG7sSSaHY"
+        },
+        {
+          "title": "65 - Kesir Problemleri 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=obez2Cw_WZE"
+        },
+        {
+          "title": "66 - Kesir Problemleri 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=Mxw35t_tf3Y"
+        },
+        {
+          "title": "67 - Kesir Problemleri 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=Rv_cz5So8rc"
+        },
+        {
+          "title": "68 - Kesir Problemleri 4. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=UdhJVVAk2ko"
+        },
+        {
+          "title": "69 - Sayısal Mantık 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=8iLMPiJkmhU"
+        },
+        {
+          "title": "70 - Sayısal Mantık 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=JntFHkpIb8E"
+        },
+        {
+          "title": "71 - Sayısal Mantık 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=dHpeo8dSyXI"
+        },
+        {
+          "title": "72 - Sayısal Mantık 4. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=4117JGMa-og"
+        },
+        {
+          "title": "73 - Sayısal Mantık 5. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=bQ45SUM1auA"
+        },
+        {
+          "title": "74 - Sayısal Mantık 6. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=MfJitUyccwM"
+        },
+        {
+          "title": "75 - Sayısal Mantık 7. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=-ZK564ZEa98"
+        },
+        {
+          "title": "76 - Grafik Problemleri 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=34f9SKkCC7g"
+        },
+        {
+          "title": "77 - Grafik Problemleri 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=kuyz6yvqpMs"
+        },
+        {
+          "title": "78 - Grafik Problemleri 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=bPx3SSjQjjg"
+        },
+        {
+          "title": "79 - Grafik Problemleri 4. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=wDUo72hYB60"
+        },
+        {
+          "title": "80 - Yaş Problemleri 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=sXjnLzxJ4tA"
+        },
+        {
+          "title": "81 - Yaş Problemleri 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=S-JOXsRcAog"
+        },
+        {
+          "title": "82 - Yüzde Problemleri 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=xDChdrZBpvs"
+        },
+        {
+          "title": "83 - Yüzde Problemleri 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=z04GP4489l8"
+        },
+        {
+          "title": "84 - Yüzde Problemleri 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=3cEBkkLKTww"
+        },
+        {
+          "title": "85 - Yüzde Problemleri 4. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=EfuW9UiGyMg"
+        },
+        {
+          "title": "86 - Karışım Problemleri - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=3hx2OCabkJ8"
+        },
+        {
+          "title": "87 - Faiz Problemleri - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=a0yBc9CleSE"
+        },
+        {
+          "title": "88 - Hareket Problemleri 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=D9EGEppCIiY"
+        },
+        {
+          "title": "89 - Hareket Problemleri 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=cO9UaR25X_Y"
+        },
+        {
+          "title": "90 - Hareket Problemleri 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=9sF16aSB2dw"
+        },
+        {
+          "title": "91 - İşçi - Havuz Problemleri 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=fDcr-IGS_Ig"
+        },
+        {
+          "title": "92 - İşçi - Havuz Problemleri 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=H-Lr_ExSNZg"
+        },
+        {
+          "title": "93 - İşçi - Havuz Problemleri 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=s7NSvqxBf9Y"
+        },
+        {
+          "title": "94 - İşlem 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=OK6fmfJZuOs"
+        },
+        {
+          "title": "95 - İşlem 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=B_OTd3UuxzA"
+        },
+        {
+          "title": "96 - Fonksiyonlar 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=gSSnFDpS5hI"
+        },
+        {
+          "title": "97 - Fonksiyonlar 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=HUQYqn6Hcss"
+        },
+        {
+          "title": "98 - Modüler Aritmetik 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=aRifGhnM0sI"
+        },
+        {
+          "title": "99 - Modüler Aritmetik 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=TMjciAz8EeE"
+        },
+        {
+          "title": "100 - Kümeler 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=AVOOexFokMs"
+        },
+        {
+          "title": "101 - Kümeler 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=D5PAUtNXB_A"
+        },
+        {
+          "title": "102 - Kümeler 3. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=i22tvZZ3HXo"
+        },
+        {
+          "title": "103 - Permutasyon 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=NoDP48JPaMY"
+        },
+        {
+          "title": "104 - Permutasyon 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=9imIZ7U48LA"
+        },
+        {
+          "title": "105 - Kombinasyon 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=g1j8PQqPcks"
+        },
+        {
+          "title": "106 - Kombinasyon 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=m4jCeycFkTs"
+        },
+        {
+          "title": "107 - Olasılık 1. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=uPrF3o4frt0"
+        },
+        {
+          "title": "108 - Olasılık 2. Bölüm - Mehmet Bilge YILDIZ",
+          "url": "https://www.youtube.com/watch?v=aehlODryKLA"
+        }
+      ]
+    },
+    {
+      "name": "2026 KPSS Türkçe (Öznur Saat Yıldırım)",
+      "url": "https://www.youtube.com/playlist?list=PLGyBp_lgs0Lhc30J06k0BRldmOe5-Wdn1",
+      "topic": "Türkçe",
+      "videos": [
+        {
+          "title": "KPSS-TURKISH 2026 OUR ROAD MAP- OZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=52SNuDuWvW8"
+        },
+        {
+          "title": "1) KPSS Türkçe - Sözcüğün Anlam Özellikleri I - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=frtR6ybFoOs"
+        },
+        {
+          "title": "2) KPSS Turkish - Semantic Features of Words II - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=YRtly3mc6yM"
+        },
+        {
+          "title": "3) KPSS Turkish - Meaning Relationships Between Words - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=m2pUxJNwZ5o"
+        },
+        {
+          "title": "4) KPSS Turkish - Inter-Word Meaning Relations Question Solution - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=8kFbSDypdb8"
+        },
+        {
+          "title": "5) KPSS Turkish - Metaphorical Ways - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=ffugOBcxTjE"
+        },
+        {
+          "title": "6) KPSS Türkçe - İkileme - Deyim - Atasözleri - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=9c9q9b1dws0"
+        },
+        {
+          "title": "7) KPSS Türkçe - Altı Çizili Söz - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=oxCGCTZnvic"
+        },
+        {
+          "title": "8) KPSS Turkish - Sentence Completion - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=vM98X60wwp0"
+        },
+        {
+          "title": "9) KPSS Turkish - Sentence Comment - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=FgxQgtqdAX0"
+        },
+        {
+          "title": "10) KPSS Turkish - Two Sentence Analysis - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=sn1NYBuTamc"
+        },
+        {
+          "title": "11) KPSS Türkçe - Cümle Birleştirme - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=r5IRJmRc8O8"
+        },
+        {
+          "title": "12) KPSS Turkish - Sentences According to Their Meanings - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=XBPEgBR93pE"
+        },
+        {
+          "title": "13) KPSS Turkish - Sentences According to Meaning Relations - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=4brOChdQJC8"
+        },
+        {
+          "title": "14) KPSS Turkish - Sentences in Terms of Provability - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=VcBRGLsRRg8"
+        },
+        {
+          "title": "15) KPSS Türkçe - Cümlede Kavramlar - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=7NK74eohang"
+        },
+        {
+          "title": "16) KPSS Turkish - Sentence Formation - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=wGJ3HoByc3w"
+        },
+        {
+          "title": "17) KPSS Turkish - Meaning in Sentence - Activity - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=93NpQUdMl6I"
+        },
+        {
+          "title": "18) KPSS Turkish - Expression Features - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=We1xZQ4L0uM"
+        },
+        {
+          "title": "19) KPSS Turkish - Modes of Expression - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=28Hn0UFB9U0"
+        },
+        {
+          "title": "20) KPSS Turkish - Ways to Develop Thoughts I - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=3gCohurf5gM"
+        },
+        {
+          "title": "21) KPSS Turkish - Ways of Developing Thoughts II - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=7mVK_c1YEeY"
+        },
+        {
+          "title": "22) KPSS Türkçe - Paragrafta Boşluk Tamamlama - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=Qh4SOwr-h28"
+        },
+        {
+          "title": "23) KPSS Turkish - Sentence Placement in Paragraph - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=Fp-1ndEpSdE"
+        },
+        {
+          "title": "24) KPSS Turkish - Sentence That Breaks Paragraph Flow - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=p06XZ_TmQoM"
+        },
+        {
+          "title": "25) KPSS Turkish - Dividing a Paragraph into Two - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=HPjmq7lk7U0"
+        },
+        {
+          "title": "26) KPSS Turkish - Paragraph Reassignment - Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=tjFUy3Q93ZE"
+        },
+        {
+          "title": "27) KPSS Turkish - Paragraph Creation | Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=veJ30c_vhrY"
+        },
+        {
+          "title": "28) KPSS Türkçe - Paragraf Soru - Cevap | Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=nIYR-dv-TY4"
+        },
+        {
+          "title": "29) KPSS Turkish - Paragraph Topic - Main Idea | Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=oPsQj1ynA4Q"
+        },
+        {
+          "title": "30) KPSS Türkçe - Paragraf Yardımcı Düşünceler | Öznur SAAT YILDIRIM - 2026",
+          "url": "https://www.youtube.com/watch?v=SPie6Hic7hQ"
+        },
+        {
+          "title": "2026 KPSS - OUR GRAMMAR ROADMAP",
+          "url": "https://www.youtube.com/watch?v=syMw9nLvZC0"
+        },
+        {
+          "title": "31) ROOT INFORMATION - STRUCTURE INFORMATION - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=QFIzIZ9IqMc"
+        },
+        {
+          "title": "32) YAPIM EKLERİ - YAPI BİLGİSİ - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=4N-dmV7Dlr8"
+        },
+        {
+          "title": "33) ÇEKİM EKLERİ - YAPI BİLGİSİ - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=THUBy7v7QCc"
+        },
+        {
+          "title": "34) WORDS BY STRUCTURE - STRUCTURE INFORMATION - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=-XziSp-vUoU"
+        },
+        {
+          "title": "34-A) STRUCTURAL INFORMATION - PROBLEM SOLVING - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=YvpPpO-r8Es"
+        },
+        {
+          "title": "35) SES BİLGİSİ - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=rg16WGJVLrw"
+        },
+        {
+          "title": "35-A) SES BİLGİSİ  ETKİNLİK - SORU ÇÖZÜMÜ - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=JU7p-BiXNXs"
+        },
+        {
+          "title": "36) NOUNS - PARTS OF SPEECH - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=aALittuKhGY"
+        },
+        {
+          "title": "37) SIFAT (ÖN AD) - SÖZCÜK TÜRLERİ - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=lVyATJZbY18"
+        },
+        {
+          "title": "38) PRONOUN (NOUN) - WORD TYPES - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=IPoyojtTpu8"
+        },
+        {
+          "title": "39) PHRASES - WORD TYPES - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=1rYPVYXzJ1g"
+        },
+        {
+          "title": "40) ADVERB (ADVERB) - WORD TYPES - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=UJTZfHVDEl8"
+        },
+        {
+          "title": "41) PREPOSITION - CONJUNCTION - EXCLUSION - WORD TYPES - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=4Z7Gn9gBvck"
+        },
+        {
+          "title": "41-A) WORD TYPES - NOUN-BASED WORDS - ACTIVITY - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=WxndetIIfO0"
+        },
+        {
+          "title": "41-B) WORD TYPES - NOUN-BASED WORDS - QUESTION SOLUTION - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=VXNJOQYeC78"
+        },
+        {
+          "title": "41-C) SÖZCÜK TÜRLERİ - İSİM SOYLU SÖZCÜKLER - KARMA SORU ÇÖZÜMÜ - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=huQgkTgionA"
+        },
+        {
+          "title": "42) FİİL (EYLEM) - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=TYfhBN-PD2E"
+        },
+        {
+          "title": "43) VERBS ACCORDING TO THEIR TENSES - SUPPLEMENTARY VERB - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=_jfLKAYGUhU"
+        },
+        {
+          "title": "44) FİİLİMSİ (EYLEMSİ) - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=45in11bExBc"
+        },
+        {
+          "title": "44-A) VERBAL NOUNS (GERUNDS) - QUESTION SOLUTION - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=CXVMchewyaY"
+        },
+        {
+          "title": "45) VERBS BY STRUCTURE - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=CH5tdIb9Xas"
+        },
+        {
+          "title": "45-A) FİİLLER  KARMA SORU ÇÖZÜMÜ - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=KZCSz8m9-us"
+        },
+        {
+          "title": "46) SÖZ ÖBEKLERİ - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=6hSPMFS8SS4"
+        },
+        {
+          "title": "46-A) SÖZ ÖBEKLERİ - ETKİNLİK - SORU ÇÖZÜMÜ - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=fJA2BfUefd8"
+        },
+        {
+          "title": "47) CÜMLENİN ÖGELERİ I - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=pi0kX0NDtBU"
+        },
+        {
+          "title": "48) ELEMENTS OF SENTENCE II - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=egA-ePmtKQU"
+        },
+        {
+          "title": "48-A) CÜMLENİN ÖGELERİ - ÇIKMIŞ SORU BENZERİ SORU ÇÖZÜMÜ - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=dm3bjAaO38Y"
+        },
+        {
+          "title": "49) CÜMLE TÜRLERİ - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=F0frWW8U4Kc"
+        },
+        {
+          "title": "50) FİİLDE ÇATI - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=SjLYDDl0i8w"
+        },
+        {
+          "title": "SPELLING RULES - HOW OSYM ASKED THE QUESTIONS - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=NjwPugRS13E"
+        },
+        {
+          "title": "51) YAZIM KURALLARI I - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=AGnNtro7yFg"
+        },
+        {
+          "title": "51-A) YAZIM KURALLARI - ETKİNLİK ÇÖZÜMLEME - 1-2-3-4-5 - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=CrFjZ2Rgvlo"
+        },
+        {
+          "title": "52) YAZIM KURALLARI II - BÜYÜK HARFLERİN KULLANIMI - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=7o0ncirIT0Q"
+        },
+        {
+          "title": "52-A) YAZIM KURALLARI - BÜYÜK HARFLERİN KULLANIMI - ETKİNLİK-6 - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=QtZ_R8LUYk4"
+        },
+        {
+          "title": "53) ORTHOGRAPHY III - SPELLING OF COMPOUND WORDS - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=qxp34_dukDk"
+        },
+        {
+          "title": "54) NOKTALAMA İŞARETLERİ I - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=jYDxJs6G8EY"
+        },
+        {
+          "title": "55) NOKTALAMA İŞARETLERİ II  - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=rD0iv8jJgoU"
+        },
+        {
+          "title": "55-A) PUNCTUATION MARKS - ACTIVITY - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=UNdCRA2ibXQ"
+        },
+        {
+          "title": "56) ANLAMDAN KAYNAKLANAN ANLATIM BOZUKLUKLARI - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=aNNwy7r7jAk"
+        },
+        {
+          "title": "57) DİL BİLGİSİNDEN KAYNAKLANAN ANLATIM BOZUKLUKLARI - KPSS - 2026 ÖZNUR SAAT YILDIRIM",
+          "url": "https://www.youtube.com/watch?v=vB_X5yf_4Vs"
+        },
+        {
+          "title": "Öznur Fırat - MEB - AGS / KPSS Sözel Mantık",
+          "url": "https://www.youtube.com/watch?v=UhHDbrM1Oxw"
+        },
+        {
+          "title": "Sözel Mantık Giriş - Öznur Fırat (MEB- AGS / KPSS SÖZEL MANTIK)",
+          "url": "https://www.youtube.com/watch?v=8eZQiuxvR9E"
+        },
+        {
+          "title": "1) Öznur Fırat (MEB- AGS / KPSS Verbal Reasoning)",
+          "url": "https://www.youtube.com/watch?v=SCLQeI9rJcI"
+        },
+        {
+          "title": "2) Öznur Fırat (MEB- AGS / KPSS Verbal Reasoning)",
+          "url": "https://www.youtube.com/watch?v=Yd-tE7MFEOc"
+        },
+        {
+          "title": "3) Öznur Fırat (MEB- AGS / KPSS SÖZEL MANTIK)",
+          "url": "https://www.youtube.com/watch?v=hSn4VqwbaYg"
+        },
+        {
+          "title": "4) Öznur Fırat (MEB- AGS / KPSS SÖZEL MANTIK)",
+          "url": "https://www.youtube.com/watch?v=NPBiMTALkxw"
+        },
+        {
+          "title": "5) Öznur Fırat (MEB- AGS / KPSS SÖZEL MANTIK)",
+          "url": "https://www.youtube.com/watch?v=O4UeyKz3vW4"
+        },
+        {
+          "title": "6) Öznur Fırat (MEB- AGS / KPSS SÖZEL MANTIK)",
+          "url": "https://www.youtube.com/watch?v=0n9yLQThoaA"
+        },
+        {
+          "title": "7) Öznur Fırat (MEB- AGS / KPSS SÖZEL MANTIK)",
+          "url": "https://www.youtube.com/watch?v=joKFgepME3I"
+        },
+        {
+          "title": "8) Öznur Fırat (MEB- AGS / KPSS SÖZEL MANTIK)",
+          "url": "https://www.youtube.com/watch?v=AOCoZJ8tSRM"
+        },
+        {
+          "title": "9) Öznur Fırat (MEB- AGS / KPSS Verbal Reasoning)",
+          "url": "https://www.youtube.com/watch?v=BIAU5K40Otg"
+        },
+        {
+          "title": "10) Öznur Fırat (MEB- AGS /KPSS Verbal Reasoning)",
+          "url": "https://www.youtube.com/watch?v=u0ljsatyd74"
+        },
+        {
+          "title": "11) Öznur Fırat (MEB- AGS /KPSS SÖZEL MANTIK)",
+          "url": "https://www.youtube.com/watch?v=DSNGSjc8W8I"
+        }
+      ]
+    },
+    {
+      "name": "2026 KPSS Coğrafya (Engin Eraydın)",
+      "url": "https://www.youtube.com/playlist?list=PLPlLdubQ1fMs-O0_vwxL7bH-S7Bi4jKsu",
+      "topic": "Coğrafya",
+      "videos": [
+        {
+          "title": "1) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN GEOGRAPHICAL LOCATION - 1",
+          "url": "https://www.youtube.com/watch?v=HUWNPYuCK4g"
+        },
+        {
+          "title": "2) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN GEOGRAPHICAL LOCATION - 2",
+          "url": "https://www.youtube.com/watch?v=Mx6Rn0vJxG8"
+        },
+        {
+          "title": "3) 2026 KPSS - AGS COĞRAFYA ENGİN ERAYDIN COĞRAFİ KONUM - 3",
+          "url": "https://www.youtube.com/watch?v=K6Eh40ODs04"
+        },
+        {
+          "title": "4) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN GEOGRAPHICAL LOCATION - 4",
+          "url": "https://www.youtube.com/watch?v=TjbMkaWu9B0"
+        },
+        {
+          "title": "5) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN GEOGRAPHICAL LOCATION - 5",
+          "url": "https://www.youtube.com/watch?v=KE0xvWFFveo"
+        },
+        {
+          "title": "6) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN Türkiye'S LANDFORMS - 1 (INTERNAL AND EXTERNAL FORCES)",
+          "url": "https://www.youtube.com/watch?v=a3wJxWxTZHs"
+        },
+        {
+          "title": "7) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN Türkiye'S LANDFORMS - 2 (GEOLOGICAL TIMES)",
+          "url": "https://www.youtube.com/watch?v=JNwPwI7mTs4"
+        },
+        {
+          "title": "8) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN Türkiye'S LANDFORMS - 3 (MOUNTAINS 1)",
+          "url": "https://www.youtube.com/watch?v=Q3MgO38w7M4"
+        },
+        {
+          "title": "9) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN Türkiye'S LANDFORMS - 4 (MOUNTAINS 2)",
+          "url": "https://www.youtube.com/watch?v=cD8LjPbGqBc"
+        },
+        {
+          "title": "10) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN Türkiye'S LANDFORMS - 5 (PLATEAUS)",
+          "url": "https://www.youtube.com/watch?v=5kqyrBOcmw8"
+        },
+        {
+          "title": "11) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN Türkiye'S LANDFORMS - 6 (PLAINS)",
+          "url": "https://www.youtube.com/watch?v=ZaUAWIqmE7Y"
+        },
+        {
+          "title": "12) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S LANDFORMS - 7 (STREAM FORMS)",
+          "url": "https://www.youtube.com/watch?v=pA3V_bjkFvI"
+        },
+        {
+          "title": "13) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S LANDFORMS - 8 (WIND AND GLACIERS)",
+          "url": "https://www.youtube.com/watch?v=qsuNezRJbjE"
+        },
+        {
+          "title": "14) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S LANDFORMS - 9 (KARSTIC FORMS)",
+          "url": "https://www.youtube.com/watch?v=1KIe0P6BqJw"
+        },
+        {
+          "title": "15) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S LANDFORMS - 10 (COASTAL FORMATION)",
+          "url": "https://www.youtube.com/watch?v=mgwG8jubx98"
+        },
+        {
+          "title": "16) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S LANDFORMS - 11 (GENERAL CHARACTERISTICS)",
+          "url": "https://www.youtube.com/watch?v=6OeiyjT0ef8"
+        },
+        {
+          "title": "17) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye CLIMATE - 1 (TEMPERATURE)",
+          "url": "https://www.youtube.com/watch?v=7awppRXBBZ4"
+        },
+        {
+          "title": "18) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye CLIMATE - 2 (PRESSURE and WIND)",
+          "url": "https://www.youtube.com/watch?v=urvMGyYnYOo"
+        },
+        {
+          "title": "19) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye CLIMATE - 3 (HUMIDITY and RAINFALL)",
+          "url": "https://www.youtube.com/watch?v=dZUy9jXpoms"
+        },
+        {
+          "title": "20) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye CLIMATE - 4 (MICROCLIMATES)",
+          "url": "https://www.youtube.com/watch?v=H3U5Rfcyd5c"
+        },
+        {
+          "title": "21) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S WATER, SOIL AND PLANT ASSETS -1 (STREAMS -1)",
+          "url": "https://www.youtube.com/watch?v=6MWM2vbvWWA"
+        },
+        {
+          "title": "22) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S WATER, SOIL AND PLANT ASSETS -2 (STREAMS -2)",
+          "url": "https://www.youtube.com/watch?v=28Xo10Pp4XA"
+        },
+        {
+          "title": "23) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S WATER, SOIL AND PLANT ASSETS - 3 (LAKES)",
+          "url": "https://www.youtube.com/watch?v=sk7WQ3pl018"
+        },
+        {
+          "title": "24) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S WATER, SOIL AND PLANT ASSETS - 4 (SEAS)",
+          "url": "https://www.youtube.com/watch?v=_izX3gKIJMk"
+        },
+        {
+          "title": "25) 2026 KPSS- AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S WATER, SOIL AND PLANT ASSETS-5 (GROUNDWATER)",
+          "url": "https://www.youtube.com/watch?v=iSvbHIDJOVQ"
+        },
+        {
+          "title": "26) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S WATER, SOIL AND PLANT ASSETS -6 (SOILS -1)",
+          "url": "https://www.youtube.com/watch?v=K5smClyuIF4"
+        },
+        {
+          "title": "27) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S WATER, SOIL AND PLANT ASSETS -7 (SOILS -2)",
+          "url": "https://www.youtube.com/watch?v=VKI_cXG8T5U"
+        },
+        {
+          "title": "28) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S WATER, SOIL AND PLANT ASSETS -8 (PLANT -1)",
+          "url": "https://www.youtube.com/watch?v=Qkrl_3etOXM"
+        },
+        {
+          "title": "29) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S WATER, SOIL AND PLANT ASSETS -9 (PLANT -2)",
+          "url": "https://www.youtube.com/watch?v=C_7RPSjIP_k"
+        },
+        {
+          "title": "30) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S WATER, SOIL AND PLANT ASSETS -10 (PLANT -3)",
+          "url": "https://www.youtube.com/watch?v=A0zJoufwcDA"
+        },
+        {
+          "title": "31) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​ENVIRONMENT AND NATURAL DISASTERS IN Türkiye -1",
+          "url": "https://www.youtube.com/watch?v=kjw9YYTNZ3k"
+        },
+        {
+          "title": "32) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​ENVIRONMENT AND NATURAL DISASTERS IN Türkiye -2",
+          "url": "https://www.youtube.com/watch?v=tHChWx6jZUw"
+        },
+        {
+          "title": "33) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​ENVIRONMENT AND NATURAL DISASTERS IN Türkiye -3",
+          "url": "https://www.youtube.com/watch?v=lzWSKj70_bs"
+        },
+        {
+          "title": "34) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​HUMAN GEOGRAPHY OF Türkiye - 1 (POPULATION -1)",
+          "url": "https://www.youtube.com/watch?v=LzdqaT11_JI"
+        },
+        {
+          "title": "35) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​HUMAN GEOGRAPHY OF Türkiye - 2 (POPULATION -2)",
+          "url": "https://www.youtube.com/watch?v=iV-yL3PhOqI"
+        },
+        {
+          "title": "36) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​HUMAN GEOGRAPHY OF Türkiye - 3 (POPULATION -3)",
+          "url": "https://www.youtube.com/watch?v=_hdSzQjix48"
+        },
+        {
+          "title": "37) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​HUMAN GEOGRAPHY OF Türkiye - 4 (POPULATION -4)",
+          "url": "https://www.youtube.com/watch?v=6X6CHpA5Qy4"
+        },
+        {
+          "title": "38) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​HUMAN GEOGRAPHY OF Türkiye - 5 (SETTLEMENT -1)",
+          "url": "https://www.youtube.com/watch?v=fe9bdh8Ejog"
+        },
+        {
+          "title": "39) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​HUMAN GEOGRAPHY OF Türkiye - 6 (SETTLEMENT -2)",
+          "url": "https://www.youtube.com/watch?v=bYiAYIRnoeA"
+        },
+        {
+          "title": "40) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​HUMAN GEOGRAPHY OF Türkiye - 7 (SETTLEMENT -3)",
+          "url": "https://www.youtube.com/watch?v=WSk__oOmyyo"
+        },
+        {
+          "title": "41) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​HUMAN GEOGRAPHY OF Türkiye - 8 (MIGRATIONS)",
+          "url": "https://www.youtube.com/watch?v=MTA6NFGlKKA"
+        },
+        {
+          "title": "42) 2026 KPSS -AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY -1- (ECONOMIC POLICIES)",
+          "url": "https://www.youtube.com/watch?v=4LfU178lPHg"
+        },
+        {
+          "title": "43) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY - 2 (AGRICULTURE 1)",
+          "url": "https://www.youtube.com/watch?v=eNJPA_sr-iw"
+        },
+        {
+          "title": "44) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY - 3 (AGRICULTURE 2)",
+          "url": "https://www.youtube.com/watch?v=pJe8obTiZ3k"
+        },
+        {
+          "title": "45) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY - 4 (AGRICULTURE 3)",
+          "url": "https://www.youtube.com/watch?v=gsWmRXvArWE"
+        },
+        {
+          "title": "46) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY - 5 (AGRICULTURE 4)",
+          "url": "https://www.youtube.com/watch?v=T1gVoxBayqQ"
+        },
+        {
+          "title": "47) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY - 6 (ANIMAL HUSBANDRY)",
+          "url": "https://www.youtube.com/watch?v=L7_SflWes4Q"
+        },
+        {
+          "title": "48) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY - 7 (MINES 1)",
+          "url": "https://www.youtube.com/watch?v=54AJDgVo6E4"
+        },
+        {
+          "title": "49) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY - 8 (MINES 2)",
+          "url": "https://www.youtube.com/watch?v=XGr2MKygNpQ"
+        },
+        {
+          "title": "50) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY -9 (ENERGY RESOURCES -1)",
+          "url": "https://www.youtube.com/watch?v=hHW5XkoXc7M"
+        },
+        {
+          "title": "51)2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY -10 (ENERGY RESOURCES 2)",
+          "url": "https://www.youtube.com/watch?v=q7XX6McWsb8"
+        },
+        {
+          "title": "52) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY - 11 (INDUSTRY)",
+          "url": "https://www.youtube.com/watch?v=iLZwhMUf51Q"
+        },
+        {
+          "title": "53) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY - 12 (INDUSTRY and TRADE)",
+          "url": "https://www.youtube.com/watch?v=zTg6KaE3VC8"
+        },
+        {
+          "title": "54) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY - 13 (TRANSPORTATION -1)",
+          "url": "https://www.youtube.com/watch?v=dzbjf0_F4c8"
+        },
+        {
+          "title": "55) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY - 14 (TRANSPORTATION -2)",
+          "url": "https://www.youtube.com/watch?v=tPXimH8IwD8"
+        },
+        {
+          "title": "56) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY - 15 (TOURISM -1)",
+          "url": "https://www.youtube.com/watch?v=BRrsimh9Ces"
+        },
+        {
+          "title": "57) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​Türkiye'S ECONOMIC GEOGRAPHY - 16 (TOURISM -2)",
+          "url": "https://www.youtube.com/watch?v=4-Q9TxL_I7Y"
+        },
+        {
+          "title": "58)2026 KPSS-AGS GEOGRAPHY ENGİN ERAYDIN ​​REGION CONCEPT AND SYSTEMATICS IN Türkiye (GEOPOLITICA...",
+          "url": "https://www.youtube.com/watch?v=Ca594ORco30"
+        },
+        {
+          "title": "59)2026 KPSS-AGS GEOGRAPHY ENGİN ERAYDIN ​​REGION CONCEPT AND SYSTEMATICS IN Türkiye (GEOPOLITICA...",
+          "url": "https://www.youtube.com/watch?v=_rHamZYjJhg"
+        },
+        {
+          "title": "60) 2026 KPSS - AGS GEOGRAPHY ENGİN ERAYDIN ​​REGION CONCEPT AND SYSTEMATICS IN Türkiye (PLAN REG...",
+          "url": "https://www.youtube.com/watch?v=kn00EgsQx4o"
+        },
+        {
+          "title": "61) 2026 KPSS - AGS Geography Engin Eraydin Camp - 1",
+          "url": "https://www.youtube.com/watch?v=-5xhRpCk90s"
+        },
+        {
+          "title": "62) 2026 KPSS - AGS Geography Engin Eraydin Camp - 2",
+          "url": "https://www.youtube.com/watch?v=hpZ67DZJVGQ"
+        },
+        {
+          "title": "63) 2026 KPSS - AGS Geography Engin Eraydin Camp - 3",
+          "url": "https://www.youtube.com/watch?v=0zQ3P73hGY8"
+        },
+        {
+          "title": "64) 2026 KPSS - AGS COĞRAFYA ENGİN ERAYDIN KAMP - 4",
+          "url": "https://www.youtube.com/watch?v=BETkfEgzmc0"
+        },
+        {
+          "title": "65) 2026 KPSS - AGS COĞRAFYA ENGİN ERAYDIN KAMP - 5",
+          "url": "https://www.youtube.com/watch?v=o1VC7AB0HTU"
+        },
+        {
+          "title": "66) 2026 KPSS - AGS Geography Engin Eraydin Camp - 6",
+          "url": "https://www.youtube.com/watch?v=_0Y4NBaK0Bc"
+        },
+        {
+          "title": "67) 2026 KPSS - AGS Geography Engin Eraydin Camp - 7",
+          "url": "https://www.youtube.com/watch?v=5qb-_o6_KEs"
+        },
+        {
+          "title": "68) 2026 KPSS - AGS COĞRAFYA ENGİN ERAYDIN KAMP - 8",
+          "url": "https://www.youtube.com/watch?v=AkwwNP_sMtE"
+        },
+        {
+          "title": "69) 2026 KPSS - AGS COĞRAFYA ENGİN ERAYDIN KAMP - 9",
+          "url": "https://www.youtube.com/watch?v=PGcuHoOQktE"
+        },
+        {
+          "title": "70) 2026 KPSS - AGS COĞRAFYA ENGİN ERAYDIN KAMP - 10",
+          "url": "https://www.youtube.com/watch?v=oUkaC87MGk4"
+        },
+        {
+          "title": "71) 2026 KPSS - AGS Geography Engin Eraydin Camp - 11",
+          "url": "https://www.youtube.com/watch?v=LklbnbM3iAc"
+        },
+        {
+          "title": "72) 2026 KPSS - AGS Geography Engin Eraydin Camp - 12",
+          "url": "https://www.youtube.com/watch?v=6TcUM6vzhgc"
+        },
+        {
+          "title": "73) 2026 KPSS - AGS COĞRAFYA ENGİN ERAYDIN KAMP - 13",
+          "url": "https://www.youtube.com/watch?v=3qgSuP32C6I"
+        },
+        {
+          "title": "74) 2026 KPSS - AGS COĞRAFYA ENGİN ERAYDIN KAMP - 14",
+          "url": "https://www.youtube.com/watch?v=esvwBm5WjsA"
+        },
+        {
+          "title": "75) 2026 KPSS - AGS Geography Engin Eraydin Camp - 15",
+          "url": "https://www.youtube.com/watch?v=GqlBq9GtEpQ"
+        },
+        {
+          "title": "76) 2026 KPSS - AGS COĞRAFYA ENGİN ERAYDIN KAMP - 16",
+          "url": "https://www.youtube.com/watch?v=aXvkFiJ9LLI"
+        },
+        {
+          "title": "77) 2026 KPSS - AGS COĞRAFYA ENGİN ERAYDIN KAMP - 17",
+          "url": "https://www.youtube.com/watch?v=Wy9qDsTaECk"
+        },
+        {
+          "title": "78) 2026 KPSS - AGS Geography Engin Eraydin Camp - 18",
+          "url": "https://www.youtube.com/watch?v=9ny2aBCby20"
+        },
+        {
+          "title": "79) 2026 KPSS - AGS Geography Engin Eraydin Camp - 19",
+          "url": "https://www.youtube.com/watch?v=ZcENpH_l3Es"
+        },
+        {
+          "title": "80) 2026 KPSS - AGS Geography Engin Eraydin Camp - 20",
+          "url": "https://www.youtube.com/watch?v=rmxF-ufzqao"
+        },
+        {
+          "title": "81) 2026 KPSS - AGS Geography Engin Eraydin Camp - 21",
+          "url": "https://www.youtube.com/watch?v=PxLJMxFBed4"
+        },
+        {
+          "title": "82) 2026 KPSS - AGS Geography Engin Eraydin Camp - 22",
+          "url": "https://www.youtube.com/watch?v=GCoEJsaSHeA"
+        },
+        {
+          "title": "83) 2026 KPSS - AGS Geography Engin Eraydin Camp - 23",
+          "url": "https://www.youtube.com/watch?v=-yDodsvO-wk"
+        },
+        {
+          "title": "84) 2026 KPSS - AGS Geography Engin Eraydin Camp - 24",
+          "url": "https://www.youtube.com/watch?v=IeAoMA5fDvg"
+        },
+        {
+          "title": "85) 2026 KPSS - AGS Geography Engin Eraydin Camp - 25",
+          "url": "https://www.youtube.com/watch?v=0NArQnbDZZI"
+        },
+        {
+          "title": "86) 2026 KPSS - AGS Geography Engin Eraydin Camp - 26",
+          "url": "https://www.youtube.com/watch?v=IUYRc6ktwm0"
+        },
+        {
+          "title": "87) 2026 KPSS - AGS Geography Engin Eraydin Camp - 27",
+          "url": "https://www.youtube.com/watch?v=ck7ajc-5o3s"
+        },
+        {
+          "title": "88) 2026 KPSS - AGS Geography Engin Eraydin Camp - 28",
+          "url": "https://www.youtube.com/watch?v=Ocntzl31MYM"
+        },
+        {
+          "title": "89) 2026 KPSS - AGS Geography Engin Eraydin Camp - 29",
+          "url": "https://www.youtube.com/watch?v=QyU8_ai5cjc"
+        },
+        {
+          "title": "90) 2026 KPSS - AGS Geography Engin Eraydin Camp - 30",
+          "url": "https://www.youtube.com/watch?v=Ko5DEamhccc"
+        },
+        {
+          "title": "91) 2026 KPSS - AGS Geography Engin Eraydin Camp - 31",
+          "url": "https://www.youtube.com/watch?v=P-oPOxgN5VA"
+        },
+        {
+          "title": "92) 2026 KPSS - AGS Geography Engin Eraydin Camp - 32 (FINAL)",
+          "url": "https://www.youtube.com/watch?v=p6KxgoIGRCs"
+        }
+      ]
+    },
+    {
+      "name": "2026 KPSS Tarih Konu Anlatımı (Ramazan Yetgin)",
+      "url": "https://www.youtube.com/playlist?list=PL5kIOunpmSBM_vApgXxIQZx5PnegGbWFF",
+      "topic": "Tarih",
+      "videos": [
+        {
+          "title": "1) KPSS  / AGS Tarih - İslamiyet Öncesi Türk Tarihi (I) - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=l51qG1kx9cY"
+        },
+        {
+          "title": "2) KPSS  / AGS Tarih - İslamiyet Öncesi Türk Tarihi (II) - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=6YZLGNmqvQY"
+        },
+        {
+          "title": "3) KPSS  / AGS Tarih - İslamiyet Öncesi Türk Devletleri Kültür ve Medeniyeti - Ramazan YETGİN",
+          "url": "https://www.youtube.com/watch?v=zY2YTXNP0i4"
+        },
+        {
+          "title": "4) KPSS  / AGS Tarih -İslamiyet Öncesi Türk Tarihi Kültür ve Medeniyeti II - Ramazan Yetgin -2026",
+          "url": "https://www.youtube.com/watch?v=h6NHmub39f4"
+        },
+        {
+          "title": "5) KPSS  / AGS Tarih - İlk Türk İslam Devletleri (I) - Ramazan Yetgin - 2026",
+          "url": "https://www.youtube.com/watch?v=EfNsV4SFc-w"
+        },
+        {
+          "title": "6) KPSS  / AGS Tarih - İlk Türk İslam Devletleri (II) - Ramazan Yetgin - 2026",
+          "url": "https://www.youtube.com/watch?v=rFHM0H3Gy_8"
+        },
+        {
+          "title": "7) KPSS  / AGS Tarih -  İlk Türk İslam Devletleri Kültür ve Medeniyeti - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=Sas1RebtIGw"
+        },
+        {
+          "title": "8) KPSS  / AGS Tarih - İlk Türk İslam Devletleri Kültür ve Medeniyeti 2 - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=poRqUfp_1Uw"
+        },
+        {
+          "title": "9) KPSS  / AGS Tarih - Anadolu Selçuklu Devleti (1075 - 1308) - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=qrRusWkpcdI"
+        },
+        {
+          "title": "10) KPSS  / AGS Tarih - 99 Soruda Genel Tekrar - Gökhan ÖZ - 2026",
+          "url": "https://www.youtube.com/watch?v=XWleqm0my0M"
+        },
+        {
+          "title": "11) KPSS / AGS History - Ottoman Empire Culture and Civilization 1 - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=WWDf3rpyppo"
+        },
+        {
+          "title": "12) KPSS  / AGS Tarih - Osmanlı Devleti Kültür ve Medeniyeti 2 - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=8yzG121TtqY"
+        },
+        {
+          "title": "13) KPSS  / AGS Tarih - Osmanlı Devleti Kültür ve Medeniyeti 3 - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=DdZiNnjkvzI"
+        },
+        {
+          "title": "14) KPSS  / AGS Tarih - Osmanlı Devleti Kültür ve Medeniyeti IV - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=lVulU-z6KFE"
+        },
+        {
+          "title": "15) KPSS  / AGS Tarih - Osmanlı Devleti Kültür ve Medeniyeti V - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=gM-0U8VVEYI"
+        },
+        {
+          "title": "16) KPSS  / AGS Tarih - 59 Soruda Genel Tekrar - Gökhan ÖZ - 2026",
+          "url": "https://www.youtube.com/watch?v=LmVbrpMSg9o"
+        },
+        {
+          "title": "17) KPSS  / AGS Tarih - Osmanlı Devleti Kuruluş Dönemi (1299 - 1453) I - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=Jw17M0NS9FE"
+        },
+        {
+          "title": "18) KPSS  / AGS Tarih - Osmanlı Devleti Kuruluş Dönemi (1299 - 1453) II - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=CTzwGy59yn8"
+        },
+        {
+          "title": "19) KPSS  / AGS Tarih - Osmanlı Devleti Yükselme Dönemi (1453 - 1595) I - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=OeySF8RnWlI"
+        },
+        {
+          "title": "20) KPSS  / AGS Tarih - Osmanlı Devleti Yükselme Dönemi (1453 - 1595) II - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=u4wwT80NlmI"
+        },
+        {
+          "title": "21) KPSS  / AGS Tarih - XVII.Yüzyılda Osmanlı Devleti - (Duraklama Dönemi) I - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=td7KMO6EXEE"
+        },
+        {
+          "title": "22) KPSS  / AGS Tarih - XVII.Yüzyılda Osmanlı Devleti - (Duraklama Dönemi) II - Ramazan YETGİN -2026",
+          "url": "https://www.youtube.com/watch?v=W1xldmEJtG4"
+        },
+        {
+          "title": "23) KPSS  / AGS Tarih - XVIII.Yüzyılda Osmanlı Devleti Gerileme Dönemi I - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=4whL_taSkvI"
+        },
+        {
+          "title": "24) KPSS  / AGS Tarih - XVIII.Yüzyılda Osmanlı Devleti Gerileme Dönemi II - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=_bI3_Yz2pFQ"
+        },
+        {
+          "title": "25) KPSS  / AGS Tarih - XIX.Yüzyılda Osmanlı Devleti Siyasi Tarihi I - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=YuW4Jo47-LM"
+        },
+        {
+          "title": "26) KPSS  / AGS Tarih - XIX.Yüzyılda Osmanlı Devleti Siyasi Tarihi II - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=BwMKqkbFKJ4"
+        },
+        {
+          "title": "27) KPSS  / AGS Tarih - XIX.Yüzyıl Islahatları I - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=BDQYgnlxQWw"
+        },
+        {
+          "title": "28) KPSS / AGS History - XIXth Century Reforms II - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=_5gNhTL0n-Y"
+        },
+        {
+          "title": "29) KPSS  / AGS Tarih - XIX.Yüzyıl Islahatları III - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=XIrCSf2VDI8"
+        },
+        {
+          "title": "30) KPSS / AGS History - Ottoman Empire History in 59 Questions - General Review - Gökhan ÖZ - 2026",
+          "url": "https://www.youtube.com/watch?v=Qb594QtzOGg"
+        },
+        {
+          "title": "31) KPSS  / AGS Tarih - XX.Yüzyıl Başlarında Osmanlı Devleti I - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=v0RIzfSJ-ik"
+        },
+        {
+          "title": "32) KPSS  / AGS Tarih - XX.Yüzyıl Başlarında Osmanlı Devleti II - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=VPcnGpqc8wo"
+        },
+        {
+          "title": "33) KPSS  / AGS Tarih - XX.Yüzyıl Başlarında Osmanlı Devleti III - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=mxiZmrRKsY8"
+        },
+        {
+          "title": "34) KPSS  / AGS Tarih - Mondros Ateşkes Antlaşması ve Cemiyetler - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=QLiVBB8TmmQ"
+        },
+        {
+          "title": "35) KPSS  / AGS Tarih - Milli Mücadele Hazırlık Dönemi I - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=IRfQl2Dq6u8"
+        },
+        {
+          "title": "36) KPSS  / AGS Tarih - Milli Mücadele Hazırlık Dönemi II - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=YZX1bIAmaEY"
+        },
+        {
+          "title": "37) KPSS  / AGS Tarih - I.TBMM Dönemi ve Gelişmeleri I - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=bDd_9yobsho"
+        },
+        {
+          "title": "38) KPSS  / AGS Tarih - I.TBMM Dönemi ve Gelişmeleri II - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=PDVq_3Ij6J8"
+        },
+        {
+          "title": "39) KPSS  / AGS Tarih - Milli Mücadele Muharebeler Dönemi I - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=i0bIqFBHD9k"
+        },
+        {
+          "title": "40) KPSS  / AGS Tarih - Milli Mücadele Muharebeler Dönemi II - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=AjeANX9w_Vg"
+        },
+        {
+          "title": "41) KPSS  / AGS Tarih - Milli Mücadele Muharebeler Dönemi III - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=fIsRB5W0mzE"
+        },
+        {
+          "title": "42) KPSS / AGS Tarih - Milli Mücadele Muharebeler Dönemi IV (Diplomatik Dönem) -Ramazan YETGİN -2026",
+          "url": "https://www.youtube.com/watch?v=6RgRieF2WCM"
+        },
+        {
+          "title": "43) KPSS / AGS Tarih - Atatürk'ün Hayatı (1881 - 1938) - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=jaglwzB6T8A"
+        },
+        {
+          "title": "44) KPSS / AGS Tarih - Atatürk Dönemi İç Politika Gelişmeleri - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=luzTG-1oQl0"
+        },
+        {
+          "title": "45) KPSS / AGS Tarih - Atatürk İlkeleri - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=1p2BU43PZQ0"
+        },
+        {
+          "title": "46) KPSS / AGS Tarih - Atatürk İnkılapları I - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=_JLt4zl0V1M"
+        },
+        {
+          "title": "47) KPSS / AGS Tarih - Atatürk İnkılapları II (Hukuk Ve Toplumsal Alanda Yapılan İnkılaplar) - 2026",
+          "url": "https://www.youtube.com/watch?v=-APMbjCivsQ"
+        },
+        {
+          "title": "48) KPSS / AGS Tarih - Atatürk İnkılapları III (Eğitim ve Kültür Alanında Yapılan İnkılaplar) - 2026",
+          "url": "https://www.youtube.com/watch?v=C6izI2IjXxk"
+        },
+        {
+          "title": "49) KPSS / AGS Tarih - Atatürk İnkılapları IV (Ekonomi, Sağlık, Ulaştırma ve Bayındırlık) - 2026",
+          "url": "https://www.youtube.com/watch?v=k8108kdT_W0"
+        },
+        {
+          "title": "50) KPSS / AGS Tarih - Atatürk Dönemi Türk Dış Politikası (1923 - 1938) - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=F0b3Bnv0SMA"
+        },
+        {
+          "title": "51) KPSS / AGS History - Culture and Civilization of the Republican Era - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=5L_hoIPIk78"
+        },
+        {
+          "title": "52) KPSS / AGS Tarih - Çağdaş Türk ve Dünya Tarihi - XX.Yüzyıl Başlarında Dünya I (1918-1939) - 2026",
+          "url": "https://www.youtube.com/watch?v=T75Wjkc7E9w"
+        },
+        {
+          "title": "53) KPSS / AGS Tarih - Çağdaş Türk ve Dünya Tarihi - XX.Yüzyıl Başlarında Dünya II (1918-1939) -2026",
+          "url": "https://www.youtube.com/watch?v=1Ew0HqMQpyQ"
+        },
+        {
+          "title": "54) KPSS / AGS Tarih - Çağdaş Türk ve Dünya Tarihi - II Dünya Savaşı (1939 - 1945) - 2026",
+          "url": "https://www.youtube.com/watch?v=aLc13KaWT9E"
+        },
+        {
+          "title": "55) KPSS / AGS Tarih - Çağdaş Türk ve Dünya Tarihi - II. Dünya Savaşı'nda Türkiye (1939-1945) - 2026",
+          "url": "https://www.youtube.com/watch?v=d77fbiafGKI"
+        },
+        {
+          "title": "56) KPSS / AGS Tarih - Çağdaş Türk ve Dünya Tarihi - Soğuk Savaş Dönemi (1947-1990) - 2026",
+          "url": "https://www.youtube.com/watch?v=M8xJ_JuNxhg"
+        },
+        {
+          "title": "57) KPSS/AGS Tarih -Çağdaş Türk ve Dünya Tarihi -Soğuk Savaş Döneminde Türkiye -Ramazan YETGİN -2026",
+          "url": "https://www.youtube.com/watch?v=2CnVwsYY2xE"
+        },
+        {
+          "title": "58) KPSS / AGS Tarih - Çağdaş Türk ve Dünya Tarihi - Yumuşama Dönemi I (1961-1990) - Ramazan YETGİN",
+          "url": "https://www.youtube.com/watch?v=AyUPMUg36Ao"
+        },
+        {
+          "title": "59) KPSS / AGS Tarih - Çağdaş Türk ve Dünya Tarihi - Yumuşama Dönemi II - Ramazan YETGİN - 2026",
+          "url": "https://www.youtube.com/watch?v=tsczXLqz1ks"
+        },
+        {
+          "title": "60) KPSS / AGS Tarih - Çağdaş Türk ve Dünya Tarihi - Küreselleşen Dünya (1990-2026) - Ramazan YETGİN",
+          "url": "https://www.youtube.com/watch?v=6rIsBjKhwVM"
+        }
+      ]
+    },
+    {
+      "name": "2026 KPSS Vatandaşlık (Esra Özkan Karaoğlu)",
+      "url": "https://www.youtube.com/playlist?list=PLGyBp_lgs0Li2KjmTVS8VQnuC4mzt3lbQ",
+      "topic": "Vatandaşlık",
+      "videos": [
+        {
+          "title": "KPSS Citizenship 2026 - Esra ÖZKAN KARAOGLU",
+          "url": "https://www.youtube.com/watch?v=A3wHmxd8m0Q"
+        },
+        {
+          "title": "1) KPSS Citizenship - Basic Concepts of Law - Social Order Rules - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=jY6gFBFwJx0"
+        },
+        {
+          "title": "2) KPSS Citizenship - Basic Concepts of Law - Sanctions of Law - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=hL0EYPRdkHA"
+        },
+        {
+          "title": "3) KPSS Vatandaşlık - Hukukun Temel Kavramları - Hukukun Dalları - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=_0fpCNp9a9U"
+        },
+        {
+          "title": "4) KPSS Citizenship - Basic Concepts of Law - Civil Law - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=vlWQ_T3fkhA"
+        },
+        {
+          "title": "5) KPSS Citizenship - Basic Concepts of Law - Driving Licenses - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=1g4KljCMPck"
+        },
+        {
+          "title": "6) KPSS Citizenship - Basic Concepts of Law - Kinship - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=_rCtBIJtxls"
+        },
+        {
+          "title": "7) KPSS Citizenship - Basic Concepts of Law - Law of Obligations - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=KfQgYPEvpWw"
+        },
+        {
+          "title": "8) KPSS Citizenship - Basic Concepts of Law - Commercial Law - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=5v-zEvIfvAA"
+        },
+        {
+          "title": "9) KPSS Citizenship - Basic Concepts of Law - Concept and Types of Rights - Esra ÖZKAN KARAOĞLU -...",
+          "url": "https://www.youtube.com/watch?v=rM23VXDBPLY"
+        },
+        {
+          "title": "10) KPSS Citizenship - Basic Concepts of Law - Acquisition of Rights - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=svtUbCrruxE"
+        },
+        {
+          "title": "11) KPSS Vatandaşlık - Hukukun Temel Kavramları - Hukukun Kaynakları - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=QwasVPv2ZZA"
+        },
+        {
+          "title": "12) KPSS Citizenship - Basic Concepts of Law - Question Solving - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=aAvcZImrfWw"
+        },
+        {
+          "title": "13) KPSS Vatandaşlık - Anayasa Hukukuna Giriş - Anayasa Kavramı - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=S6YwOxOBbqc"
+        },
+        {
+          "title": "14) KPSS Citizenship - Introduction to Constitutional Law - Constitutional History - Esra ÖZKAN K...",
+          "url": "https://www.youtube.com/watch?v=aj7f8Wczs48"
+        },
+        {
+          "title": "15) KPSS Citizenship - Constitutional History Question Solution - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=d12WIQo81TI"
+        },
+        {
+          "title": "16) KPSS Vatandaşlık - 1982 Anayasası Genel Esasları - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=6rFw_4A3YPs"
+        },
+        {
+          "title": "17) KPSS Citizenship - 1982 Constitution - Election Principles and Political Parties -Esra ÖZKAN ...",
+          "url": "https://www.youtube.com/watch?v=JXJpejGyEQg"
+        },
+        {
+          "title": "18) KPSS Citizenship - General Principles of the 1982 Constitution - Question Solution - Esra ÖZK...",
+          "url": "https://www.youtube.com/watch?v=YRQxYHAzxl0"
+        },
+        {
+          "title": "19) KPSS Citizenship - Fundamental Rights and Duties - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=8gjVuvTLOQY"
+        },
+        {
+          "title": "20) KPSS Vatandaşlık - Temel Hak ve Ödevler - Soru Çözümü - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=YeTayjwtVmI"
+        },
+        {
+          "title": "21) KPSS Citizenship - Legislation - Parliamentary Elections - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=Zs3njRXUrTY"
+        },
+        {
+          "title": "22) KPSS Citizenship - Legislation - Member of Parliament - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=tW_kz8JufBY"
+        },
+        {
+          "title": "23) KPSS Citizenship - Legislation - Internal Structure and Working Order of the Grand National A...",
+          "url": "https://www.youtube.com/watch?v=fU4dTfDTS6A"
+        },
+        {
+          "title": "24) KPSS Vatandaşlık - Yasama - TBMM Görev ve Yetkileri - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=XWqG5jgPiAo"
+        },
+        {
+          "title": "25) KPSS Citizenship - Legislation - Question Solving - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=BGhPOgx4Zu4"
+        },
+        {
+          "title": "26) KPSS Citizenship - Executive - Presidency - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=a-_K2iy1C4o"
+        },
+        {
+          "title": "27) KPSS Citizenship - Executive - Ministries - State of Emergency Management Procedures - Esra Ö...",
+          "url": "https://www.youtube.com/watch?v=dNCJ9Qvi7og"
+        },
+        {
+          "title": "28) KPSS Citizenship - Execution - Question Solution - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=xuKyKijlM60"
+        },
+        {
+          "title": "29) KPSS Vatandaşlık - Yargı - Yargı Sistemi - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=j4h-IFJzVc8"
+        },
+        {
+          "title": "30) KPSS Vatandaşlık - Yargı - Anayasa Mahkemesi - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=lrv3b08S2uI"
+        },
+        {
+          "title": "31) KPSS Citizenship - Judiciary - Other High Courts - HSK - Court of Accounts - Esra ÖZKAN KARAO...",
+          "url": "https://www.youtube.com/watch?v=d_RcBsk-C9o"
+        },
+        {
+          "title": "32) KPSS Citizenship - Judiciary - Question Solution - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=vp1OizWqKlY"
+        },
+        {
+          "title": "33) KPSS - MEB-AGS Citizenship - Human Rights Law I - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=5l1LJEWBf1A"
+        },
+        {
+          "title": "34) KPSS - MEB-AGS Citizenship - Human Rights Law II - Question Solution - Esra ÖZKAN KARAOĞLU - ...",
+          "url": "https://www.youtube.com/watch?v=szhrhPjPL6Q"
+        },
+        {
+          "title": "35) KPSS Citizenship Administrative Law - Principles and Foundations of Administrative Law -Esra ...",
+          "url": "https://www.youtube.com/watch?v=9DqriFJcQQ4"
+        },
+        {
+          "title": "36) KPSS Vatandaşlık İdare Hukuku - İdare Teşkilat Yapısı - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=aaTwuz207d4"
+        },
+        {
+          "title": "37) KPSS Vatandaşlık İdare Hukuku - Kamu Görevlileri - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=OdtaJOwyUDE"
+        },
+        {
+          "title": "38) KPSS Citizenship Administrative Law - Question Solution - Esra ÖZKAN KARAOĞLU - 2026",
+          "url": "https://www.youtube.com/watch?v=YZDM8pjcrgg"
+        }
+      ]
+    }
+  ]
+}

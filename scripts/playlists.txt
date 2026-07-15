@@ -1,0 +1,9 @@
+# KPSS Playlist Manifest
+# Format: <ders> | <seri-adı> | <playlist-url>
+# Ders adları: Türkçe, Matematik, Geometri, Tarih, Coğrafya, Vatandaşlık, Güncel Bilgiler
+
+Matematik | 2026 KPSS Matematik Konu Anlatımı (Mehmet Bilge Yıldız) | https://www.youtube.com/playlist?list=PL8xiaE-wCWlYAj1jWjyNJzKBGLVZjwPOm
+Türkçe    | 2026 KPSS Türkçe (Öznur Saat Yıldırım)                  | https://www.youtube.com/playlist?list=PLGyBp_lgs0Lhc30J06k0BRldmOe5-Wdn1
+Coğrafya  | 2026 KPSS Coğrafya (Engin Eraydın)                      | https://www.youtube.com/playlist?list=PLPlLdubQ1fMs-O0_vwxL7bH-S7Bi4jKsu
+Tarih        | 2026 KPSS Tarih Konu Anlatımı (Ramazan Yetgin)      | https://www.youtube.com/playlist?list=PL5kIOunpmSBM_vApgXxIQZx5PnegGbWFF
+Vatandaşlık  | 2026 KPSS Vatandaşlık (Esra Özkan Karaoğlu)         | https://www.youtube.com/playlist?list=PLGyBp_lgs0Li2KjmTVS8VQnuC4mzt3lbQ
